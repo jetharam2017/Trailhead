@@ -38,7 +38,7 @@
         <inputAssignments>
             <field>LastName</field>
             <value>
-                <stringValue>Jetha Ram JI</stringValue>
+                <stringValue>Jetha Ram JI Choudhary</stringValue>
             </value>
         </inputAssignments>
         <object>Contact</object>
@@ -54,5 +54,5 @@
         <recordTriggerType>Create</recordTriggerType>
         <triggerType>RecordAfterSave</triggerType>
     </start>
-    <status>Active</status>
+    <status>Draft</status>
 </Flow>
